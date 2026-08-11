@@ -1,0 +1,30 @@
+{
+  "name": "@whatsinvoice/worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint src --max-warnings 0",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "@whatsinvoice/config": "workspace:*",
+    "@whatsinvoice/db": "workspace:*",
+    "@whatsinvoice/invoices": "workspace:*",
+    "@whatsinvoice/logger": "workspace:*",
+    "@whatsinvoice/payments": "workspace:*",
+    "@whatsinvoice/shared": "workspace:*",
+    "@whatsinvoice/storage": "workspace:*",
+    "@whatsinvoice/whatsapp": "workspace:*",
+    "drizzle-orm": "^0.38.3"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vitest": "^2.1.8"
+  }
+}
